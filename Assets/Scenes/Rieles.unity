@@ -183,7 +183,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BezierVehicle
   bezierChain: {fileID: 1718149160}
   time: 0
-  travelTime: 10
+  travelTime: 20
   slerp: 2.5
   isMoving: 1
 --- !u!23 &521160691
@@ -634,10 +634,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8be7122f8aa4d3e46b8f4128f99b62ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BezierChain
-  routeName: Ruta_01
-  autoSaveOnStop: 1
-  numLinks: 7
-  linkControlPoints: 4
+  routeName: Rieles
+  autoSaveOnStop: 0
+  numLinks: 5
+  linkControlPoints: 6
   controlPointPrefab: {fileID: 2047213009}
   bezierLinkPrefab: {fileID: 1932565563}
 --- !u!4 &1718149161
